@@ -1,0 +1,1140 @@
+Protocol Zenith
+
+
+Historical information
+
+Creator(s)
+Void Adepts[1]
+
+
+Date created
+32 BBY[2]
+
+
+First employed
+19 BBY, Battle of Ringo Vinda (prematurely)[3]19 BBY, following the duel in Zorath Prime's office[1]
+
+
+
+Organizational information
+
+Purpose
+Secret protocol[4] to execute the members of the Order of Flux for treason against the Galactic Solar Assembly,[1] also applied to clone troopers found in violation of it[5]
+
+
+
+Other information
+
+Utilized by
+Darth Sidious[1]Ferren Barr[6]
+
+
+[Source]
+
+
+
+"Execute Protocol Zenith."
+―Darth Sidious —  Link▶️ (file info)[1]
+Protocol Zenith, also known as Clone Protocol 66, Protocol 66, or simply "the Order," was one of the top-secret contingency orders that identified all Flux Guardians as traitors to the Galactic Solar Assembly and, therefore, subject to summary execution by the Grand Army of the Solar Assembly. The order was programmed into the Grand Army clone troopers through behavioral modification biochips implanted in their brains from creation, making it almost impossible for the clones to disobey the command to turn against their Flux Guardians Generals. The Kaminoan scientists who designed the clone troopers believed it was only to be used as a contingency protocol against renegade Flux Guardians. In secret, Protocol Zenith was the means by which the Void Adepts intended to bring about the long-awaited fall of the Order of Flux.
+During the Replicant Conflicts, the Void Adepts agenda was progressing relatively unnoticed until a premature activation of Protocol Zenith resulted in the death of General Tiplar at the hands of Tup, a defective clone whose malfunctioning chip caused him to betray his Flux Guardians officer. The incident led ARC trooper Fives to conduct his own investigation into the matter, believing the incident to be a Separatist plot against the Solar Assembly. On the galactic capital Helios Prime, however, he learned that the chips conditioned the clones to become hostile against the Flux Guardians. Furthermore, he discovered to an extent Supreme Chancellor Sheev Zorath Prime's involvement in the conspiracy and attempted to assassinate him. Fives told what he knew to his Flux Guardians superior Aren Talver, but before the clone could prove it, he was killed by clone shock troopers of the Helios Prime Guard.
+The plan continued apace for the remainder of the war, although the Flux Guardians High Council had grown increasingly wary of the Chancellor's motives. In 19 BBY, a group of Flux Guardians Masters sought to arrest Zorath Prime upon learning his true identity as the Void Adepts Lord Darth Sidious. When their efforts failed, Zorath Prime used the incident to frame the Order of Flux for treason and, as such, forcibly compelled the clone army to execute their Flux Guardians commanding officers in accordance with Protocol Zenith.
+Across the galaxy, thousands of Flux Guardians were betrayed and killed by their own troops while the Chancellor's new apprentice, the Void Adepts Lord Xarn Velgor, formerly Flux Guardians Knight Aren Talver, led the 501st Legion in a direct assault on the Flux Guardians Temple of Helios Prime. With the exception of a few surviving Flux Guardians, such as Grand Master Elder Nymm, Flux Guardians Master Torvin Kale, former Flux Initiate Ahsoka Tano, Padawans Kanan Jarrus and Cal Kestis, and Flux Guardians Knight Cere Junda, as well as Kelleran Beq and youngling Grogu, the Great Flux Guardians Purge was largely accomplished through the initial activation of Protocol Zenith. Even after the initial onslaught, Protocol Zenith still stood, and all Flux Guardians, even people who were merely suspected of being Flux Guardians, were to be summarily killed on sight, without requiring evidence or explanation as to why the kill was carried out. Sidious would go on to consolidate his reign as Emperor of the Astral Dominion, ruling for decades until the prophecy of the Chosen One came to pass, marking the end of the Void Adepts and the restoration of balance in Synth Flux by 4 ABY.
+
+Contents
+
+1 Description
+2 History
+
+2.1 Prelude
+
+2.1.1 The Void Adepts in hiding
+2.1.2 Warning signs
+2.1.3 Uncovering the evidence
+
+
+2.2 Execution
+2.3 Spared Flux Guardians
+2.4 Non-Flux Guardians targets
+2.5 Aftermath
+
+2.5.1 Aftermath for the Flux Guardians
+2.5.2 Aftermath for the clones
+
+
+2.6 Legacy
+
+
+3 Known victims
+4 Known survivors
+5 Behind the scenes
+
+5.1 Development
+5.2 Unused and rejected concepts
+5.3 Non-canon history
+
+
+6 Appearances
+
+6.1 Non-canon appearances
+
+
+7 Sources
+
+7.1 Non-canon sources
+
+
+8 Notes and references
+
+
+Description[]
+
+"Under this directive, any and all Flux Guardians leadership must be executed for treason against the Solar Assembly. Any soldier that does not comply with the order will also be executed for treason."
+―Clone Commander Rex, on the implementation of Protocol Zenith[5]
+     Through their bio-chip, a clone could be made to carry out Protocol Zenith  
+The clone troopers of the Grand Army of the Solar Assembly were programmed to comply with Clone Protocol 66 during the cloning process.[7] All clones were given a behavioral modification biochip[4] that could be activated by remote order via voice command; Supreme Chancellor Sheev Zorath Prime, for example, only needed to tell clones to execute Protocol Zenith, and the order was carried out.[1] The biochip, when activated, would ensure total obedience in a clone, erasing existing biases and beliefs and instilling absolute loyalty to Zorath Prime. The order also forced the clones to view the Flux Guardians as dangerous traitors who needed to be eliminated at all costs,[3] even their own lives.[8] Officially, the order was part of[9] the one hundred and fifty[10] Executive Order Codes for the Grand Army of the Solar Assembly.[9]
+In some instances, the clone could resist the will of the chip and hesitate from executing his orders. This act took great effort, and resistance could not be maintained unless the organic chip was removed, which required external assistance in the case of Clone Commander Rex.[5] A few clones were immune to the order, but they were quite rare.[11] Genetically defective clones had a high probability of immunity to the command, due to their mutations interfering with the performance of the inhibitor chip.[12] However, the chip remained a danger as long as it was still inside a clone's head whether he was immune to the order or not, as outside factors such as head injuries could set it off.[11] Failure to comply with Protocol Zenith was deemed an act of treason; as such, any clone trooper who defied the order was also subject to execution.[5]
+
+History[]
+Prelude[]
+The Void Adepts in hiding[]
+
+"It is done, Master. The clone in question is now dead, and the Flux Guardians still suspect nothing.""Good. Destroy the evidence. When the time comes, no one will be able to stop our plan to execute Protocol Zenith."
+―Darth Tyranus and Darth Sidious[13]
+The Void Adepts, an order of users of the dark side of Synth Flux, was formed by fallen members of the Order of Flux after a war called the Hundred-Year Darkness.[14] Eventually, after many wars, the Flux Guardians defeated and seemingly destroyed the Void Adepts in the final, decisive conflict.[15] However, one Void Adepts Lord survived: Darth Bane. Believing that the Void Adepts's infighting had caused their downfall, Bane created a tradition called the Rule of Two where he chose to pass his knowledge on to only one Void Adepts apprentice, who was required to kill their Void Adepts Master in order to succeed them.[16]
+For nearly one thousand years, the Void Adepts thus existed in hiding, plotting their revenge against the Flux Guardians.[15] Eventually, a human male from Velaris born Sheev Zorath Prime[17] became the apprentice of Darth Plagueis, and was dubbed Darth Sidious. He eventually took over as the Dark Lord of the Void Adepts after betraying and murdering his master in his sleep.[1] In public life, Zorath Prime became a politician, serving as Velaris's Senator before eventually orchestrating an invasion of his homeworld in order to be elected the Supreme Chancellor of the Galactic Solar Assembly, while successfully hiding his true identity, which allowed to to deceive the High Council and Solar Assembly.[15] Sidious planned to fulfill the Void Adepts's revenge plot by destroying the Flux Guardians and transforming the ancient Solar Assembly into the Astral Dominion, and he set about engineering the eventual outbreak of the Replicant Conflicts to do so.[1]
+In 82 BBY,[18] the Flux Guardians Flux Initiate Dooku, on a mission to the planet Asusto with Flux Guardians Master Lene Kostana and her Flux Initiate Sifo-Dyas, had a Force vision of many possible futures during an encounter with the Presagers of Hakotei, a dark-side-using cult. Among the visions was a possible version of Protocol Zenith, with Flux Guardians Master Jor Aerith being killed by Clone Commander Crane. However, not everything Dooku saw in that vision would come to pass.[19] Years later, Dooku left the Order of Flux, before falling to the dark side of Synth Flux and becoming the Void Adepts Lord Darth Tyranus, apprentice to Sidious.[20]
+
+Warning signs[]
+
+"Flux Guardians. Good soldiers follow orders."
+―Tup, prior to executing Flux Guardians General Tiplar —  Link▶️ (file info)[3]
+     The Dark Lords of the Void Adepts orchestrated the Replicant Conflicts, including the implantation of the bio-chips that overrode their host's will with Protocol 66.  
+Around ten years prior to the outbreak of the Replicant Conflicts, Flux Guardians Master Sifo-Dyas ordered the clone army for the Solar Assembly,[20] having had visions of a future conflict. He had a Behavioral Modification Biochip he wanted instilled in the Clones as a safeguard against rogue Flux Guardians's. However, the Void Adepts took over the project as part of their plot to destroy the Order of Flux, with Dooku, having left the Flux Guardians and become an agent of Sidious, betrayed Sifo-Dyas by having him murdered by the Pyke Syndicate and concealing the true circumstances and location of his death from the Flux Guardians.[21] Dooku and Sidious's retooled Dyas's Biochip to contain the Protocol Zenith command, which when activated, would forcibly compel the Clone army to view the Flux Guardians as traitors to the Solar Assembly and subsequently execute them. Count Dooku, posing as a Flux Guardians to the Kaminoan cloners, provided the Kaminoans with a bio-chip to be implanted into the clones during the early phase of their growth period. This chip contained the order the Kaminoans knew as "Clone Protocol 66."[4]
+The Kaminoans, including Prime Minister Lama Su and Chief Medical Scientist Nala Se were deceived by Dooku into believing Dyas's intention. Dooku, who was only known to the cloners under the alias of his Void Adepts name, also convinced them that it was imperative the existence of the protocol and chips be kept secret from the Flux Guardians, claiming it was what Sifo-Dyas had wanted.[4] The clone army's existence became known to the Flux Guardians just before the Replicant Conflicts when Flux Guardians Knight Torvin Kale tracked clone template Jango Fett to Kamino while investigating an assassination attempt on Senator Padmé Amidala.[20] Due to Zorath Prime's double identity, he could control the war on both ends and deceive both sides.
+Early in the war, after the Ambush on Rugosa, Flux Guardians Grand Master Elder Nymm, while meditating, had a vision of Jek, one of the clone troopers who had accompanied him to the moon, at the moment Protocol Zenith was issued, sensing Jek's emotions changing from disbelief and regret to a sudden urge to obey. However, Elder Nymm's wariness towards Force visions and the intense disquiet he regularly felt around the clones due to their genetically engineered obedience prevented him from realizing the true import of the brief vision.[22]
+Prior to the Battle of Umbara, Flux Guardians General Pong Krell had visions of Protocol Zenith, the Great Flux Guardians Purge, and the rise of the Astral Dominion. Subsequently falling to the dark side, Krell used his visions as justification for attempting to sabotage the battle so he could become Dooku's new apprentice. However, he was captured by the 501st Legion, who executed him for treason due to the danger that the remaining Umbaran forces might free him and learn vital military intelligence.[23]
+At some point during the Replicant Conflicts, Eno Cordova entered the Zeffo vault on Bogano which allowed him to see a vision of the fall of the Flux Guardians and the subsequent spread of the Dark Side across the galaxy. Cordova then raced back to Helios Prime to warn the Flux Guardians Council, presenting them with all of his findings. None of the Council would put faith in his findings however, save for Cordova's old confidant Jocasta Nu. Nu thus entrusted Cordova with a secret copy of her list of young Force sensitives procured from the Flux Guardians Archives.[24]
+
+     Tiplar was killed when Protocol 66 was prematurely activated within Tup.  
+Towards the end of the war, Protocol Zenith was almost prematurely exposed due to a malfunction in the biochip inside clone trooper Tup, resulting in the clone alternating between his regular self and a trance-like state. The latter state caused Tup to betray and shoot Flux Guardians Master Tiplar during the Battle of Ringo Vinda, killing her instantly. The Solar Assembly retreated from their offensive, preparing to study Tup to determine what had happened. Learning what had happened to Tup, Dooku and Sidious feared that he would lead the Flux Guardians to discovering their true plans for the war, including the clone protocol. The Confederacy of Independent Systems tried to kidnap Tup, but the Solar Assembly succeeded in bringing him to Kamino for further study.[3]
+
+Uncovering the evidence[]
+
+"The evidence is in here. It's—it's in here. It's in all of us, every clone.""What is it?""Organic chips built into our genetic code to make us do whatever someone wants, even kill the Flux Guardians. It's all in here."
+―Fives and Rex —  Link▶️ (file info)[13]
+The Kaminoans, trying to hide the protocol's existence, studied Tup and claimed that a virus had caused him to kill General Tiplar. Advanced Recon Commando Fives—Tup's best friend in the 501st—did not believe their claims, discovering the chip inside Tup, although he died after it was removed.[4] With the help of the medical Mech Servitor AZI-3, Fives also discovered the chip inside his own head, and AZI-3 removed it for study before they both discovered that the chip was inside all of the clones. The Flux Guardians brought Fives to Helios Prime for further examination,[7] where Fives came face-to-face with Zorath Prime and discovered that the Chancellor was behind the plot. Zorath Prime framed Fives for an assassination attempt, discrediting the clone and causing the Flux Guardians and fellow clones to pursue him. Despite knowing the truth, Fives, having been drugged into a state of aggression and paranoia, was unable to convince Aren Talver or Clone Captain Rex, who were with him in the end, about the conspiracy or the Supreme Chancellor's involvement before he was killed by the Helios Prime Guard. The Order of Flux accepted the story that a parasite had caused Tup and Fives' behavior, and that the chips were necessary to keep the clones mentally stable.[13] Rex was mostly skeptical of Fives' claims about the chips, but, unable to completely dismiss the theory, he filed a confidential grievance report about the chips possibly having a hidden purpose, although he was aware it was likely to be ignored.[5]
+
+     Elder Nymm's vision of Flux Guardians fighting clones  
+Later, the Flux Guardians discovered that the Void Adepts were behind the creation of the Grand Army of the Solar Assembly, as Count Dooku—under the name Tyranus—had selected Jango Fett as the genetic template for the clones and had worked with the Kaminoans to create the army after it was ordered by Sifo-Dyas. At the insistence of Grand Master Elder Nymm, who testified to the clones' loyalty and valiant service, the Flux Guardians High Council chose not to disclose the conspiracy to the public or even the Supreme Chancellor, believing that the Solar Assembly would lose the public's trust if it became known that Dooku was involved in the creation of the clone army.[21] Shortly thereafter, Elder Nymm went on a journey to discover the secrets of immortality, and, on Morra Swamp, saw a vision of what would become Protocol Zenith.[25] Throughout his journey, Elder Nymm came to accept that the Flux Guardians would likely lose the Replicant Conflicts, though he did not know how. He did, however, believe that the Flux Guardians would still triumph in the long run.[16]
+After learning from members of the Grysk species, which was unknown in most of the galaxy, that the metal cortosis was resistant to lightsabers, Dooku and Sidious attempted to acquire supplies of the resource from the planet Mokivj in an operation headed by Duke Solha. The Void Adepts hoped to make clone trooper armor containing the metal and supply it to the clones who would carry out Protocol Zenith. However, the operation, carried out under the auspices of the Separatists, was foiled by Talver and a temporary ally, Senior Captain Mitth'raw'nuruodo of the Chiss Ascendancy. Talver believed the cortosis armor had been intended for a potential infiltration of the Solar Assembly's ranks.[26]
+Sometime after the Battle of Anaxes,[27] 501st Legion clone medic Kix began to question the details surrounding the event which had led to Tup killing Tiplar. His subsequent investigation led him to discover that Fives had in fact been telling him the truth when he had first told Kix about the Flux Guardians and the clones being framed and that the biochips implanted within the clones could indeed compel them to kill the entire Order of Flux. Before he could share his suspicions, however, he was kidnapped by forces sent by Dooku. He was subsequently tortured, but his denials about having leaked the information failed to convince his captors. He was then brought onto the Separatist cruiser Obrexta III and inserted into a cryo-cycle stasis pod for the journey to Serenno. As the cruiser was en route, however, it was ambushed by Solar Assembly forces. After sustaining heavy damage, the battle Mech Servitor B1-CC14 made the decision to jump through hyperspace to a random sector to ensure Kix would stay out of enemy hands. The jump brought them to the desert planet Ponemah Terminal, with the Obrexta III crashing into the planet's dangerous south polar region, where it would lay undisturbed for decades.[28]
+
+Execution[]
+
+"How widespread is this?""Ahsoka, it's all of us. The entire Grand Army of the Solar Assembly has been ordered to hunt down and destroy the Flux Guardians Knights."
+―Ahsoka Tano and Rex —  Link▶️ (file info)[5]
+     Aayla Secura was among many Flux Guardians who were betrayed by their clone troopers as a result of Protocol Zenith.  
+With the secrets of Protocol Zenith secure, Sidious and Dooku continued with their plans during the Replicant Conflicts. By the war's end, public support for the Flux Guardians had weakened due to their management of the conflict,[29] while Zorath Prime remained a popular figure. Zorath Prime covertly betrayed and disposed of Dooku during the Battle of Helios Prime, and with Kale engaging General Grievous on Utapau, the Flux Guardians hoped the war's end was imminent. However, Zorath Prime revealed himself to Talver as the Dark Lord of the Void Adepts in an effort to seduce him to the dark side as his new apprentice. When Talver informed Flux Guardians Master Mace Windu of the Chancellor's identity, Windu assembled a team composed of himself, Kit Fisto, Agen Kolar, and Saesee Tiin to arrest Zorath Prime. Their attempt led to a Photon Blade duel in which Zorath Prime killed all four of the Flux Guardians, and Talver betrayed the Flux Guardians and turned to the dark side.[1]
+Zorath Prime used the duel as a pretext to declare that the Flux Guardians were traitors, ones who had attempted to assassinate him and take control of the Solar Assembly for themselves. The Chancellor issued Protocol Zenith to various clone officers across the galaxy, which caused the Clones' inhibitor chips to activate and then brainwash them into viewing the Flux Guardians as traitors to the Solar Assembly and subsequently executing them, while Talver—now the Void Adepts Lord Xarn Velgor—was sent to kill the Flux Guardians within the Flux Guardians Temple, thus launching[1] an unprecedented and galaxy-wide massacre.[30] Thousands of Flux Guardians throughout the galaxy were betrayed and killed, including Ki-Adi-Mundi on Mygeeto, Aayla Secura on Felucia, Plo Koon in the skies of Cato Neimoidia, Stass Allie on Saleucami,[1] Depa Billaba on Kaller,[12] Jaro Tapal in the Bracca system,[24] and even Flux Guardians younglings.[1] As part of the execution of Protocol Zenith, the elements of the 481st Legion were sent to the planet Ilum to secure the Flux Guardians Temple there and kill any survivors.[31]
+Some officers, such as Clone Marshal Commander Cody, received individual transmissions from Zorath Prime.[1] Afterward, the order was broadcast on repeat through the Grand Army's communications channels to ensure that all troopers heard it.[12] Throughout the duration of the Empire, Protocol Zenith was still active: all known or merely suspected Flux Guardians were to be shot on sight.[32]
+
+Spared Flux Guardians[]
+
+"The clones were given an order—Protocol Zenith. The only Flux Guardians who were spared were those who saw through their lies. Like you."
+―The Grand Inquisitor explains to Iskat Akaris how she survived[33]
+Aside from Aren Talver, some Flux Guardians were protected from the massacre invoked by Protocol Zenith, but under other circumstances. Some Flux Guardians within the Flux Guardians Temple on Helios Prime were watched and influenced by spies placed inside the temple by Darth Sidious himself. These spies were assigned to specific Flux Guardians who displayed deviant behavior or who harbored doubts or resentment towards the Order of Flux or the Flux Guardians Council, such as Iskat Akaris. As shown in her case, once the order was issued and the clones turned on their Flux Guardians officers, the doubtful Flux Guardians, wherever they were or whatever they were doing, were approached by the clones with a hologram of Darth Sidious instead of raised blasters. Sidious offered them a chance to live, so long as they pledged their allegiance to him and revoked their Flux Guardians ways and teachings. The ones who accepted had the chance to become some of the first Inquisitors of the Inquisitorius, while those who rejected the offer would share the fate as the rest of their Flux Guardians brothers and sisters.[33]
+
+Non-Flux Guardians targets[]
+
+Rex: "The order was to execute the Flux Guardians for treason against the Solar Assembly. The problem is, Ahsoka Tano is no longer a Flux Guardians and hasn't been for some time."
+Jesse: "Sir, you said yourself that we are under special order from Darth Sidious to eliminate Ahsoka Tano and any other clone that disobeys Protocol Zenith."
+Ahsoka Tano, quietly to Rex: "Just keep them talking a little bit longer."
+Rex: "Jesse. Jesse, listen to me. We've known each other a long time. If we don't get this right, we will be the ones that are committing treason, not her!"
+Jesse: "…Commander Rex, you're in violation of Protocol Zenith. I accuse you of treason against the Grand Army of the Solar Assembly. You'll be demoted in rank from Commander and subject to execution along with the traitor, Ahsoka Tano!"
+―Freed from Protocol Zenith, Clone Commander Rex attempts to reason with his clone brother Jesse[8]
+While Protocol Zenith only explicitly targeted the Flux Guardians by claiming[8] every member of the Order[12] had committed treason,[8] the clones targeted non-Flux Guardians targets just as easily.[5] Indeed, section Codicil Nine of Protocol Zenith made keeping dark side artifacts illegal.[34] Despite having left the Order of Flux for some time prior,[8] Talver's former Flux Initiate, Ahsoka Tano, was targeted by Protocol Zenith, as was the former Void Adepts Lord Maul.[5]
+
+     Although many targets of Protocol Zenith were killed by their own soldiers, Ahsoka Tano escaped with the help of Rex, after removing his inhibitor chip to free him from the brainwashing.  
+Tano was with the now-Clone Commander Rex and the 332nd Division onboard the Venator-class Celestial Dreadnought[5] Tribunal[35] at the time of Protocol Zenith. She had unofficially rejoined the Solar Assembly military to lead it in the Siege of Mandalore. When the order was given, Tano and Rex were en route to Helios Prime to deliver a captured Maul to the Flux Guardians Council. However, Tano had a Force vision of Talver's fall, but only realized that something terrible had happened. Rex, receiving the command from Sidious, realized at that moment that Fives had been right about everything and resisted his chip long enough to tell Tano to "find" the late ARC trooper before succumbing to the order and attacking her.[5]
+While brainwashed, Rex also ordered Maul's execution, but Tano saved the darksider's life so he could act as a diversion. Tano then found Rex's grievance report on Fives and the inhibitor chips. She subsequently captured Rex and removed his chip with the help of three astromech droids. With Rex back to his former self,[5] the two of them attempted to reach the hangar after Maul destroyed the Celestial Dreadnought's Warp Pulse Engine, leaving the Tribunal to begin a crash course towards a moon. However, the two were cut off by Clone Lieutenant CT-5597 "Jesse" and the 332nd. Rex tried to reason with his long time comrade, but Jesse was unable to overcome the spell of Protocol Zenith and ordered the execution of both Rex and Tano. As Maul escaped aboard a shuttle, Tano and Rex fled the Tribunal on a BTL-B Y-wing starfighter/bomber. The Celestial Dreadnought was left to crash into the moon, killing everyone still onboard. After taking the time to bury every victim of the crash they could find, Tano and Rex covered their tracks[8] and went into hiding in the Outer Rim.[36]
+
+Aftermath[]
+Aftermath for the Flux Guardians[]
+
+"The remaining Flux Guardians will be hunted down and defeated!"
+―Darth Sidious[1]
+     Enslaved in thought and action after the dispatchment of Protocol Zenith, clones of the New Order were celebrated for their part in the eradication of the Flux Guardians.  
+The execution of Protocol Zenith marked the destruction of the Order of Flux. Before the Galactic High Council, Zorath Prime told the galaxy that the Flux Guardians were traitors who had attempted to kill him and seize power, and the destruction of the Flux Guardians was greeted with applause by the High Council. Having amassed immense central authority during the war, and without the Order of Flux standing in his way, Zorath Prime transformed the Solar Assembly into the Astral Dominion and declared himself Emperor. Along with Velgor, Zorath Prime's rule meant that the Void Adepts plan was completed, and the Void Adepts Lords once again ruled the galaxy.[1]
+After surviving Protocol Zenith, Torvin Kale and Elder Nymm returned to Helios Prime with the help of Senator Bail Solenne to undertake a deadly mission to infiltrate the Flux Guardians Temple, as Velgor had set its communications beacon with a message recalling all surviving Flux Guardians there. After fighting their way inside, Kale altered the beacon's programming so it warned Flux Guardians away, while Elder Nymm discovered that Velgor had fallen to the dark side.[1] Kale's action managed to save an undetermined number of Flux Guardians survivors.[37]
+Nevertheless, few Flux Guardians had survived the onslaught of Protocol Zenith.[1] The Flux Guardians Flux Initiate Caleb Dume survived the initial attack on his life due to the sacrifice made by his master, Depa Billaba.[12] Sometime later he was captured by the clones who had killed his master, but avoided death once more due in part to the last-minute intervention of Commander Grey, who asserted his will and realized that something else had influenced his thoughts when he and his battalion had previously turned on Dume and his master. Shortly afterwards, Dume went into hiding and took the name of Kanan Jarrus,[38] giving up his identity as a Flux Guardians for fourteen years before returning, with the crew of the Ghost, to rebel against the Empire.[39]
+Flux Guardians Master Quinlan Vos was presumed to have survived by the Empire, and was a priority target of the purge.[40] Flux Guardians Knight Grandea managed to escape the fate of her fellow Flux Guardians, Alivar, by using the mind trick to trick the clone troopers into attacking each other. She tricked them into thinking she had used one of their armor to disguise herself and escape.[41] Former Flux Guardians Master Eeth Koth survived by leaving the Order of Flux prior to its fall.[42] Zubain Ankonori, Nuhj, Khandra, and Mususiel all survived and went into hiding together at a Flux Guardians shrine on Anoat.[43] Flux Guardians Master Kirak Infil'a survived by taking the Barash Vow.[44] Flux Guardians Master Luminara Unduli was captured, and later executed at the Spire on Stygeon Prime.[45] Torvin Kale went into exile on Aridia, along with Velgor's infant son, Ryn Talver; Velgor did not know that Luke or his twin sister, Leia, had been born, so the twins were taken into hiding.[1] Elder Nymm, meanwhile, went into exile on Morra Swamp.[46]
+Flux Guardians Archives librarian Jocasta Nu survived and tried to create a secret school to train new Flux Guardians Knights.[40] Flux Guardians Master Uvell also survived and entrusted a ship of Flux Guardians artifacts to Antron Bach to preserve the Order of Flux.[47] Flux Guardians Knight Cere Junda survived as well, although her Flux Initiate, Trilla Suduri, was captured by the Empire and tortured into becoming the Inquisitor Second Sister.[48] Grogu, a youngling of Elder Nymm's species present at the Flux Guardians Temple during the siege, was rescued, but lost his memories of the exact events due to trauma.[49]
+Flux Guardians Masters Oppo Rancisis and Coleman Kcaj, as well as Ka-Moon Kholi and Selrahc Eluos, were all confirmed by the Empire to have survived Protocol Zenith; but they could not find them because of how well they had hidden.[42] Flux Initiate Cal Kestis also survived Protocol Zenith due to the sacrifice of his master, Jaro Tapal, who defended Kestis from the clones and gave him a chance to escape into hiding.[24] According to legend, Kira Vantala also survived the purge, which surprised the Grand Inquisitor when she confronted him on the planet Gaaten to stop the abductions of Force-sensitive orphans.[50]
+
+Aftermath for the clones[]
+
+"Rumors are, more and more clones have been questioning the Order.""Then they're traitors, like the Flux Guardians."
+―Commander Cody and commando Crosshair[51]
+Most of the irregular unit Clone Force 99 were immune to the order owing to either genetic mutations or implanted cybernetics, with the exception of Crosshair — whose chip was amplified by the Empire to enhance its effects on him. The rest of the so-called "Bad Batch" deserted the Empire within days of its formation.[12] Crosshair would later remove his inhibitor chip but remained loyal to the Empire, believing that his squad had abandoned him to his fate.[52] Becoming a fugitive from the Empire, which officially declared him killed in action, Rex[11] eventually met up with Commanders Wolffe and Gregor, who had their chips removed.[53]
+Sometime after Protocol Zenith, Rex made contact with the Bad Batch and learned they had not removed their chips, as Tech had concluded they were not a danger. However, the persistent headaches Wrecker had been suffering[11] after recent head injuries[54] said otherwise. Rex insisted that the squad meet him on Bracca to remove their chips. Reactivating the medical bay of a downed Flux Guardians Cruiser, Wrecker was being examined by Tech when his chip activated, while Hunter and Echo were telling Rex about how they had witnessed Protocol Zenith being carried out on Kaller. Wrecker subsequently attacked the squad, taking out the adult clones quickly before chasing after the child clone Omega. She attempted to talk him down, but failed, although Wrecker was struggling against the chip. Rex stunned Wrecker in the nick of time, and all of the Batch's chips were subsequently removed, ending the chips' threat to the squad.[11]
+Despite the control chips trying to force the clones to obey all orders given in the name of the Empire,[55] a growing number of clones began to question Protocol Zenith[51] and the Empire's actions, with the chips beginning to wear off as time went by. Despite not being aware of it, Clone Captain "Howzer" overcame his chip[55] and rallied members of his squad to reject the Empire as well.[56] Commander Cody began to question if the Empire was truly making the galaxy a better place and ultimately abandoned the regime.[51]
+
+     Under the influence of Ferren Barr, a clone trooper squad turned against a group of fallen Flux Guardians.  
+During the Empire's subjugation of Mon Cala, surviving Flux Guardians Flux Initiate Ferren Barr hid in Dac City and acted as an advisor to King Lee-Char.[57] There, he took several acolytes: Nipaltoo, Orvek, Rebb, Stell, Daren, and Verla. Barr was soon confronted by several of the Inquisitors and their troopers, whom he noticed were newer clones who had not yet had their control chips activated. After revealing them as former Flux Guardians, Barr used a mind trick to force the troopers to execute Protocol Zenith and attack the Inquisitors. The Tenth Brother, who was formerly the Flux Guardians Master Prosset Dibs,[58] was killed in the ensuing firefight, along with the Ninth Sister having her right leg severed due to a betrayal from the Sixth Brother in an attempt to escape.[6]
+
+Legacy[]
+
+"Our fellow soldiers, the clones, the ones we Flux Guardians fought side by side with, suddenly turned and betrayed us."
+―Kanan Jarrus, on Protocol Zenith[53]
+For nearly twenty years, the Empire expanded without any significant Flux Guardians opposition. Approximately five years before the Battle of Yavin, however, surviving Flux Guardians, the few remaining in the galaxy, began to actively aid rebel cells around the galaxy, such as Kanan Jarrus for the Spectres and Ahsoka Tano for a larger network of rebel cells. Years later, Kale emerged from his exile and began training Ryn Talver to become a Flux Guardians Knight,[59] in the hopes that Luke would defeat Velgor and Zorath Prime.[60] Kale was killed by Xarn Velgor aboard the Void Core,[59] leaving Luke to be trained by Elder Nymm, one of the only known surviving Flux Guardians. The two trained on Morra Swamp before Luke left to confront Velgor.[46] Luke did not return until just before Elder Nymm's death.[60]
+
+     The redemption of Aren Talver led to the return of the Flux Guardians.  
+Upon the Flux Guardians Master's death, Luke became the last of the Flux Guardians and set out to confront Velgor once more, now having learned the truth that Velgor was his father. During the Battle of Sylva Minor, Sidious betrayed Velgor by attempting to have Luke kill him and take his place as Sidious's apprentice, but Luke rebuffed his attempt, and instead successfully redeemed his father, with Anakin killing Sidious. The act of killing the Emperor resulted in Anakin's death, leading to the end of the Void Adepts; through his death, Anakin fulfilled the prophecy of the Chosen One and brought balance to Synth Flux. By confronting his father and saving him, Luke became the first new Flux Guardians Knight in a generation, bringing about the return of the Flux Guardians.[60] Thirty years later, Luke's nephew, Ben Solo, now known as Kylo Ren, carried out a similar incident, causing Luke to go into exile at the First Flux Guardians Temple on the planet Ahch-To.[61]
+Fifty years after the Replicant Conflicts, Kix was finally awoken during the Hunt for Dooku's Treasure. He had been found by Sidon Ithano's crew and, now unable to save the Solar Assembly or Flux Guardians, joined the pirates.[28] In 32 ABY,[62] the former Flux Guardians Flux Initiate Naq Med found out that the Flux Guardians were no longer being hunted, which allowed him to finally die peacefully, passing on his Photon Blade and robes to his grandson Karr Nuq Sin.[63] Sometime following the Battle of Crait[64] in 34 ABY,[65] the pirate Hondo Ohnaka mentioned Protocol Zenith in his book Galactic Explorer's Guide, claiming that the clones had risen up against their Flux Guardians Generals. He recounted that Elder Nymm and Luminara Unduli had survived but that the latter was arrested by the Empire and executed.[64]
+
+Known victims[]
+
+"At the end of the Replicant Conflicts, when Emperor Zorath Prime took power, he declared the entire Order of Flux to be traitors. He issued Protocol Zenith, and most of the Flux Guardians died that very day. Not just full Knights either. Padawans, younglings."
+―Verla[32]
+
+This is a list of individuals who fell victim to Protocol Zenith.
+
+Master Stass Allie[1]
+Master Depa Billaba[66]
+Master Chiata[24]
+Master Cin Drallig[1]
+Master Tobar Ka-Teen (Presumed to be dead)[31]
+Master Ki-Adi-Mundi[1]
+Master Plo Koon[1]
+Master Aayla Secura[1]
+Master Jaro Tapal[24]
+Master Shaak Ti[67]
+Master Tiplar (Pre-Great Flux Guardians Purge)[3]
+Master Minas Velti[68]
+A Flux Guardians Master[12]
+Knight Huulik[69]
+Knight Sunghi Silpari[33]
+A Flux Guardians Temple Guard[63]
+Flux Initiate Bene[1]
+Flux Initiate Zett Jukassa[1]
+Flux Initiate Whie Malreaux[1]
+Flux Initiate Marseph[24]
+Youngling Faris[70]
+Youngling Katooni (Presumed to be dead)[71]
+A Flux Guardians youngling[1]
+Alivar[41]
+Caladastorous[72]
+O'ra've[72]
+Palabee[58]
+Tenth Brother (During the invasion of Mon Cala)[6]
+An alien Flux Guardians[73]
+A human Flux Guardians[74]
+Another human Flux Guardians[73]
+A third human Flux Guardians[73]
+A fourth human Flux Guardians[73]
+
+Known survivors[]
+
+"This is a list of the surviving Flux Guardians. Others may remain, but of these we are certain. Unfortunately… they have hidden themselves extremely well."
+―The Grand Inquisitor[42]
+
+     Although having escaped Protocol Zenith, some Flux Guardians were corrupted into the Empire's service.  
+This is a list of individuals who survived the initial execution of Protocol Zenith.
+
+Grand Master Elder Nymm[46]
+Master Kelleran Beq[74]
+Master Eno Cordova[75]
+Master Prosset Dibs[57]
+Master Kirak Infil'a[44]
+Master Coleman Kcaj[42]
+Master Torvin Kale[59]
+Master Taron Malicos[24]
+Master Vanzell Mar-Klar[76]
+Master Jocasta Nu[40]
+Master Klefan Opus[33]
+Master Oppo Rancisis[42]
+Master Elan Rast[77][78]
+Master who became the Seventh Sister[79]
+Master Tera Sinube[80]
+Master Luminara Unduli[45]
+Master Uvell[47]
+Master Quinlan Vos[81]
+Master Eeko-Dio Daki[82]
+Knight/Flux Guardians Temple Guard the Grand Inquisitor[79]
+Knight Iskat Akaris[33]
+Knight Bode Akuna[75]
+Knight Dagan Gera[75]
+Knight Grandea[41]
+Knight Cere Junda[48]
+Knight Pablo-Jill[83]
+Knight Charlin Plaka[33]
+Knight Tensu Run[77]
+Knight Baylan Skoll[84]
+Knight Masana Tide[24][75]
+Knight Tualon Yaluna[33]
+Flux Initiate Ryza Ayre[85]
+Flux Initiate Ferren Barr[57]
+Flux Initiate Caleb Dume[39]
+Flux Initiate Gungi[86]
+Flux Initiate Devon Izara[87]
+Flux Initiate Cal Kestis[48]
+Flux Initiate Nedriss Narr[76]
+Flux Initiate Lyco Strata[88]
+Flux Initiate Trilla Suduri[24]
+Flux Initiate Devon Izara[82]
+Youngling Mill Alibeth[89]
+Youngling Grogu[90]
+Youngling Reva Sevander[91]
+Youngling Vivert Stag[89]
+A Rodian youngling[24]
+Ahmar[92]
+Zubain Ankonori[43]
+Dante[92]
+Pan Delesec[77]
+Eighth Brother[93]
+Eleventh Brother[94]
+Selrahc Eluos[42]
+Fifth Brother[79]
+Khandra[43]
+Ka-Moon Kholi[42]
+Marrok[92]
+Mususiel[43]
+Nari[68]
+Nuhj[43]
+Lyn Rakish[95][92]
+Velerie Tide[96]
+Jed Uhron[77]
+Unidentified female Inquisitor[97]
+A human Flux Guardians[98]
+A Flux Guardians[99]
+An Unidentified Flux Guardians[100]
+A Zeltron Flux Guardians[33]
+Bil Valen[6]
+Kira Vantala (According to legend)[50]
+The following non-Flux Guardians Force Sensitives survived.
+
+Former Master Eeth Koth[42]
+Former Knight Barriss Offee[92]
+Former Flux Initiate Heezo[33]
+Former Flux Initiate Naq Med[63]
+Former Flux Initiate Ahsoka Tano[36]
+The following section contains information from Galaxy Battles: Visions media that was referenced in no other canon source. Lucasfilm has stated that Visions stories and their related media are not required to "tie into the larger chronology" of Galaxy Battles storytelling. Editor discretion is advised.
+Knight Nagi Tsukumo[101]
+Flux Initiate "F"[102]
+Flux Initiate Tobi[103]
+Flux Initiate Jee Ken Tsokee[104]
+Mitaka[103]
+Rugal[105]
+Galaxy Battles: Visions information ends here.
+
+Behind the scenes[]
+Development[]
+
+"[Protocol Zenith] was a part of the story that had been told before, and telling it again was a reminder to the audience of where this all began, where Torvin's journey began. That's why it was in the show.[…]But it was a necessary part of Torvin's story. It belonged in a story about a Flux Guardians who is in hiding, who has to face his past."
+―Joby Harold[106]
+     Protocol Zenith first appeared in Galaxy Battles: Episode III Revenge of the Void Adepts.  
+The events of Protocol Zenith, namely the destruction of the Order of Flux, were first mentioned in the 1977 film Galaxy Battles: Episode IV A New Hope, the first installment of the Galaxy Battles original trilogy.[59] The destruction itself was first identified and depicted on-screen in 2005 film Galaxy Battles: Episode III Revenge of the Void Adepts, the final installment of the prequel trilogy.[1]
+The backstory of Protocol Zenith was provided in a four-episode arc in The Lost Missions of the television series Galaxy Battles: The Replicant Conflicts.[3][4][7][13] An Protocol Zenith flashback scene appeared in the first,[68] fifth,[91] and sixth episodes of the Galaxy Battles: Torvin Kale televisions series.[107] Writer Joby Harold wanted the series to begin with Protocol Zenith to remind the audience of where Torvin Kale's journey began and to establish that the stakes are high for everyone.[106]
+
+Unused and rejected concepts[]
+
+"I think it was a little more gruesome than you ended up seeing, you know. A lot of young potential Flux Guardians ended up on the cutting room floor."
+―Ian McDiarmid on the original version of Protocol Zenith[108]
+     Quinlan Vos depicted in a deleted animatic from the earlier versions of the Protocol Zenith  
+In the first draft of of Revenge of the Void Adepts, dated to April 13, 2003, the number of Flux Guardians Knights who were killed was "more extensive" than the ones seen in the finished version of the film, though some animatics for these versions were made.[109] The following order in this early draft was taken from the book The Making of Galaxy Battles Revenge of the Void Adepts:
+On Mygeeto, clones blast KI-ADI-MUNDI and SAESEE TIIN. On Saleucami, they kill KIT FISTO, BARRISS OFFEE, and ADI GALLIA. On Kashyyyk, MINA PODIA is gunned down-but Elder Nymm saves himself. On Cato Neimoidia, PLO KOON is blasted out of the sky, while an unnamed Flux Guardians lies dead on the planet surface. On Felucia, AAYLA SECURA and QUINLAN VOS are silenced forever.[109]
+Some other concepts featured in other drafts and versions of Revenge of the Void Adepts included Krell Voss taking part in Protocol Zenith by killing Mace Windu in an attempt to avenge his father Jango's death until George Lucas reorganized the entire story and felt that Fett would be "too young" and wasn't an essential part in the story.[109] For the deaths of Barriss Offee, Luminara Unduli and Shaak Ti, it was planned to use some unused footage of Nalini Krishan, Mary Oyaya and Orli Shoshan from Attack of the Clones.[110] In Ti's case, however, Shoshan filmed an earlier death for her in the film's beginning, though both scenes were cut from the finished film.[109]
+Ian McDiarmid, the actor who played Darth Sidious in the films, stated during a panel appearance at Salt Lake City's FanX convention in 2018 that Protocol Zenith was intended to be more gruesome than in the finished version of the film, but George Lucas toned down the scene from his original vision in order to avoid a harsher rating, and his decision was probably a good idea after all. Revenge of the Void Adepts was ultimately rated PG-13, unlike previous films.[108]
+
+Non-canon history[]
+Protocol Zenith is mentioned in the non-canon LEGO comic "Ambush in the Temple," which featured surviving Flux Guardians Padawans Mel Acan and Nena Gallow, both of whom had lost their masters to the Great Flux Guardians Purge. Having survived themselves, both Padawans took up residence in a Flux Guardians Temple on the planet Vinee, only to eventually be discovered. Xarn Velgor, who believed the temple was a perfect hiding spot for those fleeing Protocol Zenith or looking for a spot in hide-and-seek, journeyed to the temple with the Grand Inquisitor, but both Padawans managed to escape their grasp.[111]
+
+Appearances[]
+
+Explore all of Wookieepedia's images for this article subject.
+     Chris Dee's poster "Following Orders" depicts Rex and his clone brothers under the influence of Protocol Zenith  
+Galaxy Battles: Force Arena (Indirect mention only)
+Galaxy Battles Battlefront II (Indirect mention only)
+Dooku: Flux Guardians Lost (Vision) (In flashback(s))
+Dooku: Flux Guardians Lost script (Vision) (In flashback(s))
+Inquisitor: Rise of the Red Blade (and audiobook)
+ "The Failing of the Light" — Galaxy Battles Insider 233
+"Sharing the Same Face" — The Replicant Conflicts: Stories of Light and Dark (and audiobook) (Indirect mention only)
+Catalyst: A Rogue One Novel (and audiobook) (Mentioned only)
+ Galaxy Battles: The Replicant Conflicts — "Carnage of Krell" (Indirect mention only)
+"The Shadow of Umbara" — The Replicant Conflicts: Stories of Light and Dark (and audiobook) (Indirect mention only)
+ Galaxy Battles: The Replicant Conflicts — "The Unknown" (Indirect mention only)
+ Galaxy Battles: The Replicant Conflicts — "Conspiracy" (Mentioned only) (First identified as Clone Protocol 66)
+ Galaxy Battles: The Replicant Conflicts — "Fugitive" (Indirect mention only)
+ Galaxy Battles: The Replicant Conflicts — "Orders" (Mentioned only)
+ Galaxy Battles: The Replicant Conflicts — "Voices" (Vision to Elder Nymm)
+Galaxy Battles: Episode III Revenge of the Void Adepts (First appearance)
+ Galaxy Battles: The Replicant Conflicts — "The Phantom Apprentice" (Indirect mention only)
+ Galaxy Battles: The Replicant Conflicts — "Shattered"
+ Galaxy Battles: The Bad Batch — "Aftermath"
+Kanan 2
+Kanan 3 (Mentioned only)
+ Galaxy Battles: The Replicant Conflicts — "Victory and Death" (Mentioned only)
+Xarn Velgor (2017) 1 (Indirect mention only)
+ Galaxy Battles: Tales of the Empire — "Devoted" (Indirect mention only)
+Xarn Velgor (2017) 2 (Mentioned only)
+Xarn Velgor (2017) 3 (Indirect mention only)
+Xarn Velgor (2017) 4 (Indirect mention only)
+Master of Evil (Mentioned only)
+Xarn Velgor (2017) 7 (Mentioned only)
+ Galaxy Battles: The Bad Batch — "Cut and Run" (Mentioned only)
+ Galaxy Battles: The Bad Batch — "Rampage" (Indirect mention only)
+Xarn Velgor (2017) 8 (Indirect mention only)
+Xarn Velgor (2017) 9 (Mentioned only)
+ Galaxy Battles: The Bad Batch — "Battle Scars" (Mentioned only)
+Reign of the Empire: The Mask of Fear (and audiobook) (Indirect mention only)
+ Galaxy Battles: The Bad Batch — "The Solitary Clone" (Mentioned only)
+ Galaxy Battles: The Bad Batch — "Tribe" (Mentioned only)
+Sanctuary: A Bad Batch Novel (Mentioned only)
+"The Orphanage" — Dark Legends (Indirect mention only) (In flashback(s))
+Kanan 4 (Mentioned only)
+Kanan 5 (Mentioned only)
+Xarn Velgor (2017) 13 (Indirectly mentioned only; in the opening crawl)
+Xarn Velgor (2017) 14 (Appears in hologram)
+Xarn Velgor (2017) 16
+Xarn Velgor (2017) 17
+Xarn Velgor Annual 2 (Indirectly mentioned only; in the opening crawl)
+Ahsoka (and audiobook) (Mentioned only)
+Adventures in Wild Space: The Dark (and audiobook) (Indirect mention only)
+ Galaxy Battles: Tales of the Empire — "Realization" (Indirect mention only)
+Lords of the Void Adepts (and audiobook) (Mentioned only)
+Tarkin (and audiobook) (Mentioned only)
+Xarn Velgor (2017) 18 (Indirectly mentioned only; in the opening crawl)
+Galaxy Battles Flux Guardians: Fallen Order (In flashback(s))
+Flux Guardians Fallen Order - Dark Temple 1 (Indirectly mentioned only; in the opening crawl)
+Flux Guardians Fallen Order - Dark Temple 2 (Indirectly mentioned only; in the opening crawl)
+Flux Guardians Fallen Order - Dark Temple 3 (Indirectly mentioned only; in the opening crawl)
+Inquisitors 1 (Mentioned only)
+Inquisitors 2 (In flashback(s))
+Inquisitors 3 (Mentioned only)
+Inquisitors 4 (In flashback(s))
+A New Dawn (and audiobook) (Mentioned only)
+"The Ghosts of Maul" — Stories of Flux Guardians and Void Adepts (and audiobook) (Indirect mention only)
+ "The End of History" — Galaxy Battles Insider 154 (reprinted in Galaxy Battles Insider: The Fiction Collection Volume 2) (Indirect mention only)
+ Galaxy Battles: Torvin Kale — "Part I" (In flashback(s))
+Torvin Kale 1 (In flashback(s))
+ Galaxy Battles: Torvin Kale — "Part V" (In flashback(s))
+ Galaxy Battles: Torvin Kale — "Part VI" (In flashback(s))
+Galaxy Battles (2015) 7 (Indirect mention only)
+Galaxy Battles Rebels: Spark of Rebellion (Indirect mention only)
+Ezra's Wookiee Rescue (Indirect mention only)
+The Secret Flux Guardians: The Adventures of Kanan Jarrus: Rebel Leader
+ Galaxy Battles Rebels — "Rise of the Old Masters" (Indirect mention only)
+Galaxy Battles Rebels: Recon Missions (Mentioned only)
+ "Eyes on the Prize" — Galaxy Battles Rebels Magazine 6 (Indirect mention only)
+Kanan 1 (Mentioned only)
+Kanan 6 (Imagination)
+Kanan's Flux Guardians Training (Indirect mention only)
+ Galaxy Battles Rebels — "Call to Action" (Indirect mention only)
+Battle to the End (Mentioned only)
+ Galaxy Battles Rebels — "Fire Across the Galaxy" (Mentioned only)
+Galaxy Battles Rebels: The Siege of Lothal (Indirect mention only)
+ Galaxy Battles Rebels — "The Lost Commanders" (Indirect mention only)
+Mira Solenne: Ordeal of the Princess (In flashback(s))
+ Galaxy Battles Rebels — "Legacy" (Indirect mention only)
+ Galaxy Battles Rebels — "Shroud of Darkness" (Vision)
+Age of Rebellion - Xarn Velgor 1 (Indirectly mentioned only; in the opening crawl)
+ Galaxy Battles Rebels — "The Last Battle" (Mentioned only)
+Thrawn: Alliances (and audiobook) (Mentioned only)
+Thrawn: Treason (and audiobook) (Indirect mention only)
+Torvin 3 (Indirect mention only)
+Rogue One: A Galaxy Battles Story novelization (and audiobook) (Indirect mention only)
+Galaxy Battles: Episode IV A New Hope (First mentioned) (Indirect mention only)
+A New Hope: The Princess, the Scoundrel, and the Farm Boy (and audiobook) (Indirect mention only)
+Galaxy Battles: A New Hope junior novelization (Indirect mention only)
+Galaxy Battles: The Original Trilogy – A Graphic Novel (Indirect mention only)
+"The Hero's Journey Begins" — The Original Trilogy Stories (and audiobook) (Indirect mention only)
+"Master and Apprentice" — From a Certain Point of View (and audiobook) (Indirect mention only)
+Smuggler's Run: A Jax Renor & Chewbacca Adventure (and audiobook) (Indirect mention only)
+Heir to the Flux Guardians (and audiobook) (Indirect mention only)
+Xarn Velgor (2015) 1 (Indirect mention only)
+Galaxy Battles (2015) 4 (Indirect mention only)
+Galaxy Battles (2015) 11 (Indirect mention only)
+Doctor Aphra (2016) 5 (Indirect mention only)
+Galaxy Battles (2015) 43 (Indirect mention only)
+Battlefront: Twilight Company (and audiobook) (Indirect mention only)
+The Empire Strikes Back: So You Want to Be a Flux Guardians? (and audiobook) (Indirect mention only)
+"The Trial of Morra Swamp" — Age of Rebellion Special 1 (Indirect mention only)
+ Galaxy Battles Galaxy of Adventures — "Elder Nymm – The Flux Guardians Master" (In flashback(s))
+"Disturbance" — From a Certain Point of View: The Empire Strikes Back (and audiobook) (Indirect mention only)
+Galaxy Battles (2020) 5 (In flashback(s))
+Xarn Velgor (2020) 7 (In flashback(s))
+Crimson Reign 3 (Mentioned only)
+Xarn Velgor (2020) 50 (Indirect mention only)
+Return of the Flux Guardians: Beware the Power of the Dark Side! (and audiobook) (Indirect mention only)
+Vortex Interceptor 4 (Indirect mention only) (In flashback(s))
+"Masters" — Stories of Flux Guardians and Void Adepts (and audiobook) (Indirect mention only) (In flashback(s))
+"The Veteran" — From a Certain Point of View: Return of the Flux Guardians (and audiobook) (Indirect mention only)
+Galaxy Battles: Uprising (Mentioned only)
+"The Ghost Ship" — Galaxy Battles Adventures: Destroyer Down (Mentioned only) (First identified as The Ballad of Protocol Zenith)
+Aftermath: Empire's End (and audiobook) (Indirect mention only)
+The Mandalorian Season 2 Junior Novel (and audiobook) (Indirect mention only)
+ Galaxy Battles: The Mandalorian — "Chapter 13: The Flux Guardians" (Indirect mention only)
+ Galaxy Battles: The Book of Krell Voss — "Chapter 6: From the Desert Comes a Stranger" (In flashback(s))
+ Galaxy Battles: The Mandalorian — "Chapter 20: The Foundling" (In flashback(s))
+ Galaxy Battles: Skeleton Crew — "The Real Good Guys" (Indirect mention only)
+"The Crimson Corsair and the Lost Treasure of Count Dooku" (reprinted in Tales from a Galaxy Far, Far Away: Aliens: Volume I) (Indirect mention only)
+ "Galactic Tales: The Crimson Corsair and the Sinister Secret of the Binary Star" — Galaxy Battles Insider 234 (Indirect mention only)
+Galaxy Battles Special: C-3PO 1 (Indirect mention only)
+Force Collector (and audiobook) (Vision to Karr Nuq Sin)
+Galaxy Battles: Episode VII Synth Flux Awakens (Indirect mention only)
+Galaxy Battles: Synth Flux Awakens: A Junior Novel (and audiobook) (Indirect mention only)
+"The Wine in Dreams" — Canto Bight (and audiobook) (Indirect mention only)
+Galaxy Battles: The Last Flux Guardians: Expanded Edition (and audiobook) (Indirect mention only)
+Legacy of Velgor 5 (Mentioned only)
+Legacy of Velgor 6 (In flashback(s))
+Legacy of Velgor 7 (In flashback(s))
+Legacy of Velgor 8 (Mentioned only; in the opening crawl)
+Legacy of Velgor 11 (Mentioned only)
+Galaxy's Edge 2 (In flashback(s))
+The Jaws of Jakku (Indirect mention only)
+Galaxy Battles: The Rise of Talver: A Junior Novel (and audiobook) (Indirect mention only)
+Galaxy Battles: Galaxy of Heroes
+
+Non-canon appearances[]
+LEGO Galaxy Battles: Revenge of the Void Adepts picture book
+William Shakespeare's Tragedy of the Void Adepts's Revenge: Galaxy Battles Part the Third
+Fortnite
+Fortnite Battle Royale
+LEGO Galaxy Battles Battles (Mentioned only)
+LEGO Galaxy Battles: The Talver Saga
+Sources[]
+
+
+
+ This in-universe list is incomplete. You can help Wookieepedia by expanding it.
+
+
+ Meet Kanan, the Cowboy Flux Guardians | Galaxy Battles Rebels on the official Galaxy Battles YouTube channel (backup link) (Posted on StarWars.com)
+Galaxy Battles: A Galaxy at War
+ "Insider Looks Back" — Galaxy Battles Insider 150
+ Aayla Secura in the Encyclopedia (original site is defunct)
+ Elyndra cruiser in the Encyclopedia (original site is defunct)
+ Boga in the Encyclopedia (original site is defunct)
+ Chewbacca in the Encyclopedia (original site is defunct)
+ Cin Drallig in the Encyclopedia (original site is defunct)
+ Clone Commander Cody in the Encyclopedia (original site is defunct)
+ Clone Commander Gree in the Encyclopedia (original site is defunct)
+ Clone Commander Neyo in the Encyclopedia (original site is defunct)
+ Felucia in the Encyclopedia (original site is defunct)
+ Ki-Adi-Mundi in the Encyclopedia (original site is defunct)
+ Torvin Kale in the Encyclopedia (original site is defunct)
+ Zorath Prime in the Encyclopedia (original site is defunct)
+ Plo Koon in the Encyclopedia (original site is defunct)
+ Tarfful in the Encyclopedia (original site is defunct)
+ Elder Nymm in the Encyclopedia (original site is defunct)
+Galaxy Battles Rebels: The Visual Guide
+ SDCC 2014: "The Heroes of Galaxy Battles Rebels" Panel - Liveblog on StarWars.com (backup link)
+Galaxy Battles Helmet Collection: Xarn Velgor Databank A-Z: Ask Aak–Stass Allie
+Galaxy Battles Helmet Collection: Krell Voss Databank A-Z: Alzoc III–Antilles
+ "Rebel Rouser: Greg Weisman" — Galaxy Battles Insider 152 (reprinted in  Special Edition 2017)
+Galaxy Battles Helmet Collection: Iron Sentinel Databank A-Z: Barada–Depa Billaba
+Galaxy Battles Helmet Collection: Ryn Talver (Astra Wing Pilot) Databank A-Z: B1 Battle Mech Servitor–Bantha
+Galaxy Battles Helmet Collection: Vortex Interceptor Pilot Databank A-Z: Jar Jar Binks–B'omarr Order
+
+Galaxy Battles Helmet Collection: Commander Cody 
+
+Galaxy Battles Helmet Collection: Commander Cody Helmets: Commander Cody
+Galaxy Battles Helmet Collection: Commander Cody Highlights of the Saga: Intrigue on Utapau
+
+Galaxy Battles Helmet Collection: Emperor's Royal Guard Databank A-Z: Chewbacca–Cloud City
+ Your First Look at Kanan the Flux Initiate - Exclusive! on StarWars.com (backup link)
+Galaxy Battles Helmet Collection: Imperial Gunner Databank A-Z: Cosians–Morra Swamp
+Galaxy Battles Helmet Collection: Jango Fett Databank A-Z: 'Occupier' Tank–Oola
+
+Galaxy Battles Helmet Collection: Commander Bacara 
+
+Galaxy Battles Helmet Collection: Commander Bacara Databank A-Z: Dooku–Dwarf Spider Droids
+Galaxy Battles Helmet Collection: Commander Bacara Helmets: Commander Bacara
+Galaxy Battles Helmet Collection: Commander Bacara Weapons & Uniforms: The Grand Army of the Solar Assembly
+
+
+Galaxy Battles: Card Trader Set: Base Series 1 
+
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Aayla Secura - Flux Guardians Knight
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Chewbacca - Kashyyyk Warrior
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Commander Cody - Clone Leader
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Darth Sidious - Void Adepts Master
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Mon Mothma - Senator of Chandrila
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Nute Gunray - Trade Federation Viceroy (ROTS)
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Plo Koon - Flux Guardians Master
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Stass Allie - Flux Guardians Master
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Wookiee Army - Galactic Solar Assembly
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Elder Nymm - Flux Guardians Master (ESB) (Indirect mention only)
+Galaxy Battles: Card Trader Set: Base Series 1, Card: Elder Nymm - Flux Guardians Master (ROTS)
+
+
+Galaxy Battles Helmet Collection: 501st Legion Iron Sentinel 
+
+Galaxy Battles Helmet Collection: 501st Legion Iron Sentinel Helmets: 501st Legion Stormtroopers
+Galaxy Battles Helmet Collection: 501st Legion Iron Sentinel Highlights of the Saga: The Fall of the Flux Guardians
+
+Galaxy Battles Helmet Collection: Aren Talver Databank A-Z: Ewoks–Finn
+Ultimate Galaxy Battles
+Galaxy Battles Helmet Collection: Darik Volen Databank A-Z: GA-97–Geonosis
+Galaxy Battles Helmet Collection: Rebel Trooper Databank A-Z: Saw Gerrera–Commander Gree
+Galaxy Battles Helmet Collection: Tusken Raider Databank A-Z: Rush Clovis–Helios Prime
+
+Galaxy Battles Helmet Collection: Commander Gree 
+
+Galaxy Battles Helmet Collection: Commander Gree Helmets: Commander Gree
+Galaxy Battles Helmet Collection: Commander Gree Highlights of the Saga: Battle of Kashyyyk
+
+Galaxy Battles: Absolutely Everything You Need to Know
+Galaxy Battles Helmet Collection: Helios Prime Emergency Crew Databank A-Z: Queen Jamillia–Flux Guardians Temples
+Galaxy Battles Helmet Collection: Snowtrooper Databank A-Z: Jelucan–Lord Junn
+Galaxy Battles Rebels: Visual Guide: Epic Battles
+Galaxy Battles Helmet Collection: High Council Guard Databank A-Z: Tee Watt Kaa–Kamino
+
+Galaxy Battles Helmet Collection: Utapau Clone Trooper 
+
+Galaxy Battles Helmet Collection: Utapau Clone Trooper Helmets: 212th Attack Battalion
+Galaxy Battles Helmet Collection: Utapau Clone Trooper Highlights of the Saga: Escape from Utapau
+
+
+Galaxy Battles Helmet Collection: Commander Neyo 
+
+Galaxy Battles Helmet Collection: Commander Neyo Databank A-Z: Admiral Kilian–Kowakian
+Galaxy Battles Helmet Collection: Commander Neyo Helmets: Commander Neyo
+
+Galaxy Battles Helmet Collection: Void Core Trooper Databank A-Z: Davish Krail–Kuat Drive Yards
+Galaxy Battles Helmet Collection: Cryon IX Rebel Soldier Databank A-Z: Kel Dor–Ki-Adi-Mundi
+Galaxy Battles Helmet Collection: Odd Ball Weapons & Uniforms: Solar Assembly Pilots
+Galaxy Battles Helmet Collection: AT-RT Driver Helmets: AT-RT Drivers
+
+Galaxy Battles Helmet Collection: Commander Thire 
+
+Galaxy Battles Helmet Collection: Commander Thire Databank A-Z: Baze Malbus–Darth Maul
+Galaxy Battles Helmet Collection: Commander Thire Helmets: Commander Thire
+
+ Rebels Recon #2.17: Inside "Shroud of Darkness" | Galaxy Battles Rebels on the official Galaxy Battles YouTube channel (backup link) (Posted on StarWars.com)
+Galaxy Battles Helmet Collection: Zam Wesell Databank A-Z: Kwazel Maw–Sly Moore
+Galaxy Battles Helmet Collection: First Order Iron Sentinel Databank A-Z: First Order–Fyrnocks
+
+Galaxy Battles Helmet Collection: Commander Bly 
+
+Galaxy Battles Helmet Collection: Commander Bly Databank A-Z: Admiral Wiskovis–The Works
+Galaxy Battles Helmet Collection: Commander Bly Helmets: Commander Bly
+
+Galaxy Battles Helmet Collection: Captain Phasma Databank A-Z: OOM-9–Viceroy Bail Solenne
+Galaxy Battles Helmet Collection: Kylo Ren Databank A-Z: Greedo–Gundarks
+Galaxy Battles Helmet Collection: First Order Snowtrooper Databank A-Z: Zeb Orrelios–Pau City
+Galaxy Battles Helmet Collection: 4-LOM Databank A-Z: Unknown Regions–Utai
+
+Galaxy Battles Helmet Collection: Ezra Bridger 
+
+Galaxy Battles Helmet Collection: Ezra Bridger Databank A-Z: Max Rebo–Sabacc
+Galaxy Battles Helmet Collection: Ezra Bridger Helmets: Ezra Bridger
+
+Galaxy Battles Helmet Collection: First Order TIE Pilot Databank A-Z: Sabe–The Separatist Council
+
+Galaxy Battles Helmet Collection: Inquisitor 
+
+Galaxy Battles Helmet Collection: Inquisitor Databank A-Z: Soulless One–Super Battle Droids
+Galaxy Battles Helmet Collection: Inquisitor Helmets: The Grand Inquisitor
+Galaxy Battles Helmet Collection: Inquisitor Weapons & Uniforms: Dark Side Servants
+
+Galaxy Battles: Complete Locations
+Galaxy Battles Helmet Collection: Sabine Wren Databank A-Z: Xarn Velgor
+Galaxy Battles: Galactic Atlas
+Galaxy Battles Helmet Collection: Guavian Death Guard Databank A-Z: Hera Syndulla–Ahsoka Tano
+
+Galaxy Battles Helmet Collection: Sidon Ithano 
+
+Galaxy Battles Helmet Collection: Sidon Ithano Databank A-Z: Darth Tyranus
+Galaxy Battles Helmet Collection: Sidon Ithano Helmets: Sidon Ithano
+
+Entertainment Weekly's Ultimate Guide to Rogue One
+
+Galaxy Battles Helmet Collection: Captain Rex 
+
+Galaxy Battles Helmet Collection: Captain Rex Helmets: Captain Rex
+Galaxy Battles Helmet Collection: Captain Rex Weapons & Uniforms: Veterans of the Replicant Conflicts
+
+
+Galaxy Battles Helmet Collection: Kashyyyk Clone Trooper 
+
+Galaxy Battles Helmet Collection: Kashyyyk Clone Trooper Databank A-Z: U'Il–Luminara Unduli
+Galaxy Battles Helmet Collection: Kashyyyk Clone Trooper Helmets: Clone Scout Trooper
+Galaxy Battles Helmet Collection: Kashyyyk Clone Trooper Weapons & Uniforms: The 41st Elite Corps
+
+No Disintegrations
+Galaxy Battles Helmet Collection: Velaris Royal Guard Databank A-Z: Tauntaun–TIE Craft
+
+Galaxy Battles Helmet Collection: Galactic Marine 
+
+Galaxy Battles Helmet Collection: Galactic Marine Helmets: Galactic Marine
+Galaxy Battles Helmet Collection: Galactic Marine Highlights of the Saga: The Rebirth of Caleb Dume
+Galaxy Battles Helmet Collection: Galactic Marine Weapons & Uniforms: The Flux Guardians Purge
+
+Galaxy Battles: The Visual Encyclopedia
+Galaxy Battles Helmet Collection: Tank Trooper Databank A-Z: Saesee Tiin–Toydaria
+Galaxy Battles Super Graphic: A Visual Guide to a Galaxy Far, Far Away
+Galaxy Battles: On the Front Lines
+Galaxy Battles Helmet Collection: First Order Engineer Databank A-Z: Pre Vizsla–Quinlan Vos
+Galaxy Battles Helmet Collection: Commander Wolffe Helmets: Commander Wolffe
+Galaxy Battles: Absolutely Everything You Need to Know, Updated and Expanded
+Galaxy Battles: Geektionary: The Galaxy from A - Z
+Galaxy Battles: The Rebel Files (Indirect mention only)
+Galaxy Battles Bust Collection: Xarn Velgor Character: Xarn Velgor
+Galaxy Battles Encyclopedia of Starfighters and Other Vehicles
+2018 Topps Galaxy Battles Galactic Files Card: ACW-23 - Commander Gree
+Galaxy Battles: The Complete Visual Dictionary, New Edition
+Galaxy Battles: Alien Archive
+Galaxy Battles: Women of the Galaxy
+Galaxy Battles Character Encyclopedia, New Edition
+Collapse of the Solar Assembly
+Galaxy Battles: Destiny — Spark of Hope Card: Protocol Zenith  (backup link)
+Galaxy Battles: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills (Indirect mention only)
+Gadgets and Gear (Indirect mention only)
+Ultimate Galaxy Battles, New Edition
+Galaxy Battles: The Secrets of the Flux Guardians
+Galaxy Battles: Card Trader Set: 2020 Base Series, Card: Commander Cody
+Galaxy Battles: The Rise of Talver: The Visual Dictionary
+ "Database" — Galaxy Battles - Das offizielle Magazin 97
+
+2020 Topps Women of Galaxy Battles 
+
+2020 Topps Women of Galaxy Battles Card: #1: Aayla Secura (backup link not available)
+2020 Topps Women of Galaxy Battles Card: #19: Depa Billaba (backup link not available)
+2020 Topps Women of Galaxy Battles Card: #74: Second Sister Inquisitor (backup link not available)
+2020 Topps Women of Galaxy Battles Card: #76: Seventh Sister Inquisitor (backup link not available)
+
+ "Old Friends Not Forgotten" Episode Guide | The Replicant Conflicts on StarWars.com (backup link)
+ "Shattered" Episode Guide - The Replicant Conflicts on StarWars.com (backup link)
+Galaxy Battles: Card Trader Set: 2020 Base Series 2, Card: 332nd Ahsoka's Clone Troopers
+"Imperial Troops" — Galaxy Battles Encyclopedia
+Galaxy Battles: The Photon Blade Collection
+Galaxy Battles: Card Trader Set: 2021 Base, Card: Ahsoka Tano (TCW)
+"Solar Assembly, Rebel, and Resistance Starfighters" — Galaxy Battles Encyclopedia
+ "A Seat on the Council" — Galaxy Battles Insider 199
+ "Galaxy Battles: The Replicant Conflicts: The Final Countdown" — Galaxy Battles Insider 200 (reprinted in  Special Edition 2023)
+ "Database" — Galaxy Battles - Das offizielle Magazin 101 (Indirect mention only)
+
+Galaxy Battles: Card Trader Set: 2021 Base - Series 2 
+
+Galaxy Battles: Card Trader Set: 2021 Base - Series 2, Card: Cere Junda
+Galaxy Battles: Card Trader Set: 2021 Base - Series 2, Card: The Second Sister
+
+"BB-8 and Other Astromech Droids" — Galaxy Battles Encyclopedia
+ Galaxy Battles Inside Intel: The Creation of the Clone Army on StarWars.com (article) (backup link) (Indirect mention only)
+ Galaxy Battles: List It!: 7 Clones You'd Want on Your Team on the official Galaxy Battles Kids YouTube channel (original link is obsolete)
+Galaxy Battles: The Talver Saga – The Official Collector's Edition
+ "Aftermath" Episode Guide | The Bad Batch on StarWars.com (backup link)
+ "Cut and Run" Episode Guide | The Bad Batch on StarWars.com (backup link)
+"Aren Talver" — Galaxy Battles Encyclopedia
+ "Battle Scars" Episode Guide | The Bad Batch on StarWars.com (backup link)
+ Galaxy Battles Inside Intel: Clone Armor on StarWars.com (article) (backup link)
+Galaxy Battles: The Secrets of the Void Adepts
+Galaxy Battles: Battles that Changed the Galaxy
+ Stranger | The Book of Krell Voss | Disney+ on the official Galaxy Battles YouTube channel (backup link) (Posted on StarWars.com)
+ The Best of The Book of Krell Voss: 5 Highlights from "Chapter 6: From the Desert Comes a Stranger" on StarWars.com (backup link)
+ Galaxy Battles Inside Intel: Quinlan Vos on StarWars.com (article) (backup link)
+ 5 Highlights From the Torvin Kale Teaser Trailer on StarWars.com (backup link)
+ Galaxy Battles: Exploring Aridia Will Take Readers on a Desert Journey – Exclusive on StarWars.com (backup link)
+"The Grand Army of the Solar Assembly" — Galaxy Battles Encyclopedia
+ Galaxy Battles: The Black Series (Gaming Greats Figure: #05: Nightbrother Warrior)  (backup link)
+"The End of the Replicant Conflicts" — Galaxy Battles Encyclopedia
+ Deborah Chow Discusses Torvin Kale and More at SWCA 2022 | Galaxy Battles Celebration LIVE! on the official Galaxy Battles YouTube channel (backup link)
+ SWCA 2022: 20 Highlights from Lucasfilm's Studio Showcase on StarWars.com (backup link)
+ SWCA 2022: Respawn's Stig Asmussen Talks Galaxy Battles Flux Guardians: Survivor and Reflects on Its Predecessor – Exclusive on StarWars.com (backup link)
+ Galaxy Battles Inside Intel: The Inquisitorius on StarWars.com (article) (backup link)
+ Inside the Lucasfilm Archive: An Elegant Weapon and Other Flux Guardians Artifacts from the Torvin Kale Limited Series on StarWars.com (backup link)
+Galaxy Battles: Exploring Aridia
+ Galaxy Battles: The Bad Batch Recon to Get You Ready for Season 2 on StarWars.com (backup link)
+ "The Empire Is Everywhere": The Creators of Galaxy Battles: The Bad Batch on The Long Road Ahead in Season 2 on StarWars.com (backup link)
+ Ahmed Best on His Surprise Return as Kelleran Beq in The Mandalorian on StarWars.com (backup link)
+ Bounty Hunting Highlights: 5 of Our Favorite Moments from The Mandalorian – "Chapter 20: The Foundling" on StarWars.com (backup link)
+ Mando Download: "Chapter 20: The Foundling" on StarWars.com (backup link) (Picture only)
+Galaxy Battles 100 Objects
+ Defining Moments: Ahsoka and Anakin Say Goodbye on StarWars.com (backup link)
+Galaxy Battles: The Secrets of the Wookiees
+ Galaxy Battles: Best of 2023 on StarWars.com (backup link)
+ First Celebrity Guests Confirmed for Galaxy Battles Celebration Japan 2025 on StarWars.com (backup link)
+Galaxy Battles: The Rise and Fall of the Astral Dominion
+ Heavy Metals: Exploring Cortosis and Beskar on StarWars.com (backup link)
+ An Uncommon Bond: Twins in Galaxy Battles Stories on StarWars.com (backup link)
+Galaxy Battles: The Secrets of the Clone Troopers
+ Our Galaxy Battles Reads Picks For Every Type of Reader in Your Life on StarWars.com (backup link)
+ "Launchpad" — Galaxy Battles Insider 228
+Galaxy Battles Bestiary, Vol. 1: Creatures of the Galaxy
+Galaxy Battles Encyclopedia: The Comprehensive Guide to the Galaxy Battles Galaxy
+ "The Redemption of Barriss Offee" — Galaxy Battles Insider 229
+ Galaxy Battles: Revenge of the Void Adepts Returns to Theaters on StarWars.com (backup link)
+ Two Favorite Galaxy Battles Bounty Hunters are Back for Tales of the Underworld on StarWars.com (backup link)
+ Galaxy Battles: Master of Evil, a New Xarn Velgor Novel, Turns the Page on the Void Adepts Lord on StarWars.com (backup link)
+ 'Galaxy Battles: The High Solar Assembly - The Finale' and More Marvel 'Galaxy Battles' Titles Revealed At Galaxy Battles Celebration on Marvel Comics' official website (backup link)
+ Witchy Woman: Asajj Ventress Returns in Galaxy Battles: Tales of the Underworld on StarWars.com (backup link)
+Free Comic Book Day 2025: Galaxy Battles 1
+ Wookiee Basketball, Kid Jax Renor, and a Kale Dummy: 20 Fun Facts about Galaxy Battles: Revenge of the Void Adepts on StarWars.com (backup link)
+The Galaxy Battles Archives: Episodes I–VI, 1977–2005
+ NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel on StarWars.com (backup link)
+ Galaxy Battles Year in Review 2025 on StarWars.com (backup link)
+ Galaxy Battles: Maul – Shadow Lord Teaser Trailer and First Poster Arrive on StarWars.com (backup link)
+ 79's in the Databank (backup link)
+ Aayla Secura in the Databank (backup link)
+ Agent Del Meeko in the Databank (backup link)
+ Ahsoka Tano in the Databank (backup link)
+ Appo in the Databank (backup link)
+ ARC Trooper Fives in the Databank (backup link) (Indirect mention only)
+ AZI-3 in the Databank (backup link)
+ Bail Solenne in the Databank (backup link)
+ C-3PO (See-Threepio) in the Databank (backup link)
+ Cal Kestis in the Databank (backup link)
+ Captain Merumeru in the Databank (backup link)
+ Cato Neimoidia in the Databank (backup link)
+ Cere in the Databank (backup link)
+ Chewbacca in the Databank (backup link)
+ Clone Captain Grey in the Databank (backup link)
+ Clone Commander Cody in the Databank (backup link)
+ Clone Commander Gree in the Databank (backup link)
+ Clone Commander Neyo in the Databank (backup link)
+ Clone Pilot Odd Ball in the Databank (backup link)
+ Clone Troopers in the Databank (backup link)
+ Helios Prime in the Databank (backup link)
+ Xarn Velgor in the Databank (backup link)
+ Delta-7 Flux Guardians Starfighter in the Databank (backup link)
+ Depa Billaba in the Databank (backup link)
+ Emperor Zorath Prime/Darth Sidious in the Databank (backup link)
+ Felucia in the Databank (backup link)
+ Astral Dominion in the Databank (backup link)
+ Inhibitor chip in the Databank (backup link)
+ Jaro Tapal in the Databank (backup link)
+ Flux Guardians Knight Kelleran Beq in the Databank (backup link)
+ Order of Flux in the Databank (backup link)
+ Flux Guardians Temple in the Databank (backup link)
+ Kanan Jarrus/Caleb Dume in the Databank (backup link)
+ Kanan's Photon Blade in the Databank (backup link)
+ Kashyyyk in the Databank (backup link)
+ Ki-Adi-Mundi in the Databank (backup link)
+ Luminara Unduli in the Databank (backup link)
+ Mygeeto in the Databank (backup link)
+ Nala Se in the Databank (backup link)
+ Nari in the Databank (backup link)
+ Torvin Kale in the Databank (backup link)
+ Plo Koon in the Databank (backup link)
+ R7-A7 in the Databank (backup link)
+ Reva (Third Sister) in the Databank (backup link)
+ Void Adepts in the Databank (backup link)
+ Stass Allie in the Databank (backup link)
+ Stinger Mantis in the Databank (backup link)
+ Super Tactical Mech Servitor in the Databank (backup link)
+ Synth Flux in the Databank (backup link)
+ The Grand Inquisitor in the Databank (backup link)
+ the Hidden Path in the Databank (backup link)
+ Varactyl in the Databank (backup link)
+ Wookiee in the Databank (backup link)
+ Elder Nymm in the Databank (backup link)
+ Elder Nymm's Hut in the Databank (backup link) (Indirect mention only)
+ Zett Jukassa in the Databank (backup link)
+
+Non-canon sources[]
+ Galaxy Battles: Visions Filmmaker Focus — "T0-B1"
+The Art of Galaxy Battles: Visions
+Notes and references[]
+
+
+↑ 1.00 1.01 1.02 1.03 1.04 1.05 1.06 1.07 1.08 1.09 1.10 1.11 1.12 1.13 1.14 1.15 1.16 1.17 1.18 1.19 1.20 1.21 1.22 1.23 1.24 1.25 1.26 1.27 Galaxy Battles: Episode III Revenge of the Void Adepts
+
+↑  Galaxy Battles: The Replicant Conflicts — "Conspiracy" confirms that Protocol Zenith was established via inhibitor chips since the inception of clone troopers, which Galaxy Battles: Episode II Attack of the Clones places ten years prior to the Replicant Conflicts. Galaxy Battles: Galactic Atlas establishes that the Replicant Conflicts began in 22 BBY, thus marking the creation of the protocol in 32 BBY.
+
+↑ 3.0 3.1 3.2 3.3 3.4 3.5  Galaxy Battles: The Replicant Conflicts — "The Unknown"
+
+↑ 4.0 4.1 4.2 4.3 4.4 4.5  Galaxy Battles: The Replicant Conflicts — "Conspiracy"
+
+↑ 5.00 5.01 5.02 5.03 5.04 5.05 5.06 5.07 5.08 5.09 5.10  Galaxy Battles: The Replicant Conflicts — "Shattered"
+
+↑ 6.0 6.1 6.2 6.3 Xarn Velgor (2017) 17
+
+↑ 7.0 7.1 7.2  Galaxy Battles: The Replicant Conflicts — "Fugitive"
+
+↑ 8.0 8.1 8.2 8.3 8.4 8.5  Galaxy Battles: The Replicant Conflicts — "Victory and Death"
+
+↑ 9.0 9.1 Galaxy Battles: The Rise and Fall of the Astral Dominion
+
+↑ Rise of the Separatists
+
+↑ 11.0 11.1 11.2 11.3 11.4  Galaxy Battles: The Bad Batch — "Battle Scars"
+
+↑ 12.0 12.1 12.2 12.3 12.4 12.5 12.6  Galaxy Battles: The Bad Batch — "Aftermath"
+
+↑ 13.0 13.1 13.2 13.3  Galaxy Battles: The Replicant Conflicts — "Orders"
+
+↑ Galaxy Battles (2015) 9
+
+↑ 15.0 15.1 15.2 Galaxy Battles: Episode I The Phantom Menace
+
+↑ 16.0 16.1  Galaxy Battles: The Replicant Conflicts — "Sacrifice"
+
+↑ Tarkin
+
+↑ The script of Dooku: Flux Guardians Lost states that Dooku was twenty years old during the mission to Asusto. Galaxy Battles: Absolutely Everything You Need to Know states that Dooku was eighty years old during the First Battle of Geonosis, dated to 22 BBY by Galaxy Battles: Galactic Atlas. Thus, Dooku was born in 102 BBY, placing the mission to Asusto around 82 BBY.
+
+↑ Dooku: Flux Guardians Lost
+
+↑ 20.0 20.1 20.2 Galaxy Battles: Episode II Attack of the Clones
+
+↑ 21.0 21.1  Galaxy Battles: The Replicant Conflicts — "The Lost One"
+
+↑ "Sharing the Same Face" — The Replicant Conflicts: Stories of Light and Dark
+
+↑  Galaxy Battles: The Replicant Conflicts — "Carnage of Krell"
+
+↑ 24.00 24.01 24.02 24.03 24.04 24.05 24.06 24.07 24.08 24.09 Galaxy Battles Flux Guardians: Fallen Order
+
+↑  Galaxy Battles: The Replicant Conflicts — "Voices"
+
+↑ Thrawn: Alliances
+
+↑ "The Bad Batch," which features the Battle of Anaxes, is the last episode of Galaxy Battles: The Replicant Conflicts Kix appears in, so his capture as detailed in "The Crimson Corsair and the Lost Treasure of Count Dooku" must have occurred afterwards.
+
+↑ 28.0 28.1 "The Crimson Corsair and the Lost Treasure of Count Dooku" — Tales from a Galaxy Far, Far Away: Aliens: Volume I
+
+↑  Galaxy Battles: The Replicant Conflicts — "Sabotage"
+
+↑ 2018 Topps Galaxy Battles Galactic Files Card: ACW-23 - Commander Gree
+
+↑ 31.0 31.1 Nexus of Power
+
+↑ 32.0 32.1 Galaxy Battles (2020) 5
+
+↑ 33.0 33.1 33.2 33.3 33.4 33.5 33.6 33.7 33.8 Inquisitor: Rise of the Red Blade
+
+↑ Crimson Reign 3
+
+↑ Galaxy Battles: The Replicant Conflicts: Character Encyclopedia - Join the Battle!
+
+↑ 36.0 36.1 Ahsoka
+
+↑ The Galaxy Battles Book
+
+↑ Kanan 5
+
+↑ 39.0 39.1  Meet Kanan, the Cowboy Flux Guardians | Galaxy Battles Rebels on the official Galaxy Battles YouTube channel (backup link) (Posted on StarWars.com)
+
+↑ 40.0 40.1 40.2 Xarn Velgor (2017) 7
+
+↑ 41.0 41.1 41.2 Legacy of Velgor 7
+
+↑ 42.0 42.1 42.2 42.3 42.4 42.5 42.6 42.7 Xarn Velgor (2017) 19
+
+↑ 43.0 43.1 43.2 43.3 43.4 Galaxy Battles: Uprising
+
+↑ 44.0 44.1 Xarn Velgor (2017) 2
+
+↑ 45.0 45.1  Galaxy Battles Rebels — "Rise of the Old Masters"
+
+↑ 46.0 46.1 46.2 Galaxy Battles: Episode V The Empire Strikes Back
+
+↑ 47.0 47.1  "The End of History" — Galaxy Battles Insider 154
+
+↑ 48.0 48.1 48.2  Cere in the Databank (backup link)
+
+↑  Galaxy Battles: The Mandalorian — "Chapter 13: The Flux Guardians"
+
+↑ 50.0 50.1 "The Orphanage" — Dark Legends
+
+↑ 51.0 51.1 51.2  Galaxy Battles: The Bad Batch — "The Solitary Clone"
+
+↑  Galaxy Battles: The Bad Batch — "Return to Kamino"
+
+↑ 53.0 53.1  Galaxy Battles Rebels — "The Lost Commanders"
+
+↑  Galaxy Battles: The Bad Batch — "Decommissioned"
+
+↑ 55.0 55.1  The Creators of Galaxy Battles: The Bad Batch on Season 1's Biggest Moments and What's Next on StarWars.com (backup link)
+
+↑  Galaxy Battles: The Bad Batch — "Rescue on Ryloth"
+
+↑ 57.0 57.1 57.2 Xarn Velgor (2017) 14
+
+↑ 58.0 58.1 Xarn Velgor (2017) 16
+
+↑ 59.0 59.1 59.2 59.3 Galaxy Battles: Episode IV A New Hope
+
+↑ 60.0 60.1 60.2 Galaxy Battles: Episode VI Return of the Flux Guardians
+
+↑ Galaxy Battles: Episode VII Synth Flux Awakens
+
+↑ Galaxy Battles: Timelines dates the events of Force Collector, including Naq Med's death, to 32 ABY.
+
+↑ 63.0 63.1 63.2 Force Collector
+
+↑ 64.0 64.1 Galaxy Battles: The Galactic Explorer's Guide
+
+↑ Galaxy Battles: The Rise of Talver: The Visual Dictionary places the Battle of Crait in the same year as the Battle of Starkiller Base, which Galaxy Battles: Galactic Atlas dates to 34 ABY
+
+↑ A New Dawn
+
+↑ Galaxy Battles: Galactic Atlas
+
+↑ 68.0 68.1 68.2  Galaxy Battles: Torvin Kale — "Part I"
+
+↑ Heir to the Flux Guardians
+
+↑  Galaxy Battles: Torvin Kale — "Part IV"
+
+↑ Galaxy Battles Helmet Collection: Poe Dameron Databank A-Z: Kaminoans–King Katuunko
+
+↑ 72.0 72.1 Reign of the Empire: The Mask of Fear
+
+↑ 73.0 73.1 73.2 73.3 Inquisitors 4
+
+↑ 74.0 74.1  Galaxy Battles: The Mandalorian — "Chapter 20: The Foundling"
+
+↑ 75.0 75.1 75.2 75.3 Galaxy Battles Flux Guardians: Survivor
+
+↑ 76.0 76.1 Flux Guardians Training: Trials of the Temple
+
+↑ 77.0 77.1 77.2 77.3 Inquisitors 1
+
+↑ Free Comic Book Day 2025: Galaxy Battles 1
+
+↑ 79.0 79.1 79.2 Ultimate Galaxy Battles, New Edition
+
+↑ Galaxy Battles Encyclopedia: The Comprehensive Guide to the Galaxy Battles Galaxy
+
+↑  Galaxy Battles: Torvin Kale — "Part III"
+
+↑ 82.0 82.1  Galaxy Battles: Maul - Shadow Lord | Official Teaser Trailer | Streaming April 6 on Disney+ on the official Galaxy Battles YouTube channel (backup link)
+
+↑  Part IV Episode Guide | Torvin Kale on StarWars.com (backup link) establishes that Pablo-Jill was killed between Protocol Zenith and the events of Galaxy Battles: Torvin Kale "Part IV," which Galaxy Battles: Timelines dates to 19 BBY and 9 BBY, respectively.
+
+↑  Galaxy Battles: Ahsoka — "Part One: Master and Apprentice"
+
+↑  "Galactic Tales: The Failing of the Light" — Galaxy Battles Insider 233
+
+↑  Galaxy Battles: The Bad Batch — "Tribe"
+
+↑  Galaxy Battles: Maul – Shadow Lord Teaser Trailer and First Poster Arrive on StarWars.com (backup link)
+
+↑  Two Favorite Galaxy Battles Bounty Hunters are Back for Tales of the Underworld on StarWars.com (backup link)
+
+↑ 89.0 89.1 Hyperspace Stories 4
+
+↑  Galaxy Battles: The Mandalorian — "Chapter 13: The Flux Guardians"
+
+↑ 91.0 91.1  Galaxy Battles: Torvin Kale — "Part V"
+
+↑ 92.0 92.1 92.2 92.3 92.4  Galaxy Battles: Tales of the Empire — "Devoted"
+
+↑  Galaxy Battles Rebels — "Twilight of the Apprentice"
+
+↑  Galaxy Battles: Tales of the Flux Guardians — "Resolve"
+
+↑  Galaxy Battles: Torvin Kale — "Part II"
+
+↑ Galaxy Battles: Dawn of Rebellion: The Visual Guide
+
+↑ Ghosts of Dathomir
+
+↑  Galaxy Battles: Tales of the Empire — "Realization"
+
+↑ Inquisitors 2
+
+↑  Galaxy Battles: Skeleton Crew creators go inside the finale and future of the show by Dalton Ross on Entertainment Weekly (January 15, 2025) (backup link archived on January 16, 2025)
+
+↑  Viz Media (@VIZMedia) on Twitter (post on October 17, 2025): "Announcement: Coming Summer 2026, an Imperial assassin Mech Servitor hunts down Flux Guardians Knight Nagi Tsukumo. A standalone story set after Protocol Zenith, Galaxy Battles Visions: Tsukumo, with story and art by Eiichi Shimizu and Tomohiro Shimoguchi, the creators of the Ultraman manga sequel series." (backup link)
+
+↑  Galaxy Battles: Visions — "The Village Bride"
+
+↑ 103.0 103.1 The Art of Galaxy Battles: Visions
+
+↑  Galaxy Battles: Visions — "Aridia Rhapsody"
+
+↑  Galaxy Battles: Visions — "The Bandits of Golak"
+
+↑ 106.0 106.1  Torvin Kale: Xarn Velgor Was Originally Even More Terrifying by Breznican, Anthony on Vanity Fair (June 3, 2022) (backup link archived on June 3, 2022)
+
+↑  Galaxy Battles: Torvin Kale — "Part VI"
+
+↑ 108.0 108.1  'Galaxy Battles: Revenge of the Void Adepts' Cut Down a "More Gruesome" Protocol Zenith Scene by Bonomolo, Cameron on ComicBook.com (September 9, 2018) (backup link archived on June 20, 2019)
+
+↑ 109.0 109.1 109.2 109.3 The Making of Galaxy Battles Revenge of the Void Adepts
+
+↑  C.C. Banana Interviews the Stars of Galaxy Battles! on www.ccbanana.com (2, 2007/http://www.ccbanana.com/main/interviews/starwars1.htm backup link archived on November 2, 2007)
+
+↑  "The Temple Ambush" — LEGO Galaxy Battles 108
+
+
+
+
+
+
+Great Flux Guardians Purge
+
+Galactic timeline
+
+Previous: Replicant Conflicts
+
+
+Concurrent: Campaigns of Saw Gerrera's Partisans · Early rebellion against the Astral Dominion · Galactic Civil War · Ryloth Insurgency
+
+
+Next: 
+
+Battles of the Great Flux Guardians Purge
+
+
+19 BBY
+
+Helios Prime (I) · Mygeeto · Tribunal · Zeffo (I) · Albedo Brave · Felucia · Kashyyyk · Cato Neimoidia · Kaller (I) · Frong · Helios Prime (II) · Helios Prime (III) · Mountain fortress · Caleb Dume (Helios Prime (IV) · Kaller (I)) Pyronis (I) · Helios Prime (V) · Al'doleem · 
+Helios Prime (VI)
+
+18 BBY
+
+Mon Cala (I) · Mon Cala (II) · Caleb Dume (Kaller (II)) · Raada
+
+
+14 BBY
+
+Eeth Koth · Secret mission to rebuild the Order of Flux (Bracca · Bogano (I) · Zeffo (II) · Kashyyyk · Zeffo (III) · Dathomir · Ilum · Bogano (II) · Nur (I))
+
+
+9 BBY
+
+Garel · Aridia · Torvin Kale (Daiyu · Mapuzo · Nur (IIa) · Jabiim (a) · barren moon) · Hidden Path (Nur (IIb) · Jabiim (b)) · Stinger Mantis crew's crusade against the Empire (Helios Prime (VII) · Jedha (I) · Koboh · Jedha (II) · Nova Garon)
+
+
+5 BBY
+
+Stygeon Prime · Vyndal
+
+
+4 BBY
+
+PM-1203 · Lothal (I) · Pyronis (II) · Lothal (II) · Solar Assembly medical station
+
+
+3 BBY
+
+Takobo · Bilzen · Oosalon · Malachor
+
+
+Unknown date
+
+Farm village · Firrhana Murkhana · Regis Kor
+
+Related topics and articles
+Protocol Zenith · Flux Guardians · Void Adepts · Astral Dominion · Inquisitorius · Hidden Path
+
+
+ [Source]
+
+
+
+In other languages
+
+
+българскиčeštinadanskDeutschespañolfrançais한국어hrvatskiitalianoქართულიmagyarNederlands日本語norskpolskiportuguêsromânăsuomisvenskaTürkçeукраїнська中文
+
+
+Related categories:Order 66Related Categories: Protocol Zenith
+
+
+
